@@ -9,6 +9,11 @@ import {
   SiPlotly,
   SiPytest,
   SiKaggle,
+  SiPandas,
+  SiApachespark,
+  SiJupyter,
+  SiReact,
+  SiVite,
 } from 'react-icons/si'
 
 const BASE = import.meta.env.BASE_URL
@@ -16,6 +21,34 @@ const BASE = import.meta.env.BASE_URL
 export const projects = [
   {
     id: 1,
+    title: {
+      en: 'Analysis of Locational Marginal Prices in the National Electric System (SEN) and recommendations using graphs',
+      es: 'Análisis de Precios Marginales Locales del SEN y recomendación con grafos',
+    },
+    href: 'https://makore-0612.github.io/energia_datosmasivos/',
+    description: {
+      en: 'Analysis of over 5.4 million locational marginal prices from Mexico\'s wholesale electricity market, across 2,459 nodes from August to October 2026, to find out whether prices have a network structure. I implemented LSH, PageRank, A-Priori, PCY and SON from scratch to find 13 price communities that follow transmission regions, identify which zones congest together, and recommend where to place battery, solar, wind or industrial load projects. Everything is presented on an interactive website. The biggest challenge was reducing the data volume without losing information: grouping near-identical nodes into 414 classes and turning each hour into a signed congestion basket, which taught me when an approximate algorithm is worth it over an exact one.',
+      es: 'Análisis de más de 5.4 millones de precios marginales locales del Mercado Eléctrico Mayorista, de 2,459 nodos entre agosto y octubre de 2026, para descubrir si los precios tienen estructura de red. Implementé a mano LSH, PageRank, A-Priori, PCY y SON para encontrar 13 comunidades de precio que siguen a las regiones de transmisión, identificar qué zonas se congestionan juntas y recomendar dónde ubicar proyectos de baterías, solares, eólicos o cargas industriales. Todo se presenta en una página interactiva. El mayor reto fue reducir el volumen sin perder información: agrupar nodos casi idénticos en 414 clases y convertir cada hora en una canasta de congestión con signo, lo que me enseñó cuándo vale la pena un algoritmo aproximado frente al exacto.',
+    },
+    collaborators: [
+      { name: 'Nadia Ramos', github: 'https://github.com/Nad2710' },
+      { name: 'Karen A. Castrillo', github: 'https://github.com/agn3si' }
+    ],
+    image: `${BASE}images/sen.png`,
+    tools: [
+      { Icon: SiPython,      color: '#3776AB', label: 'Python'       },
+      { Icon: SiApachespark, color: '#E25A1C', label: 'Apache Spark' },
+      { Icon: SiScikitlearn, color: '#ff6d00', label: 'ScikitLearn'  },
+      { Icon: SiReact,       color: '#61DAFB', label: 'React'        },
+      { Icon: SiVite,        color: '#646CFF', label: 'Vite'         },
+    ],
+    tags: {
+      en: ['Graphs', 'Frequent itemsets', 'Recommender', 'Energy'],
+      es: ['Grafos', 'Itemsets frecuentes', 'Recomendación', 'Energía'],
+    },
+  },
+  {
+    id: 2,
     title: {
       en: 'Data migration and BI dashboard for an ice cream shop',
       es: 'Migración de datos y tablero BI para una nevería',
@@ -44,28 +77,6 @@ export const projects = [
     tags: {
       en: ['BI', 'ETL', 'Dashboard', 'Containers'],
       es: ['BI', 'ETL', 'Tablero', 'Contenedores'],
-    },
-  },
-  {
-    id: 2,
-    title: {
-      en: 'Analysis of seismic activity in Mexico',
-      es: 'Análisis de actividad sísmica en México',
-    },
-    href: 'https://seismologicalintelligence.streamlit.app/',
-    description: {
-      en: 'Analysis of over 50 years of seismic events in Mexico to estimate — using regression models — the number of aftershocks within 24 hours and the maximum possible aftershock magnitude within 48 hours, via an interactive dashboard. Motivated by recent seismic events around the world, I set out to create this system. One of the biggest challenges in data processing was differentiating which earthquake the aftershocks belonged to, based on geographical analysis.',
-      es: 'Análisis de más de 50 años de eventos en México para estimar a través de modelos de regresión la cantidad de réplicas a 24 horas y mayor magnitud posible de réplica a 48 horas desde un dashboard interactivo. Motivado por los eventos sísmicos recientes a lo largo del mundo, me dispuse a crear este sistema. Uno de los mayores retos del procesamiento de los datos fue diferenciar a qué sismo pertenecían las réplicas acorde a los análisis geográficos.',
-    },
-    image: `${BASE}images/seism.png`,
-    tools: [
-      { Icon: SiPython, color: '#3776AB', label: 'Python' },
-      { Icon: SiScikitlearn,   color: '#ff6d00', label: 'ScikitLearn'   },
-      { Icon: SiStreamlit,   color: '#E64748', label: 'Streamlit'   },
-    ],
-    tags: {
-      en: ['Prediction', 'Investigation', 'Planning', 'Visualization'],
-      es: ['Predicción', 'Investigación', 'Planeación', 'Visualización'],
     },
   },
   {
