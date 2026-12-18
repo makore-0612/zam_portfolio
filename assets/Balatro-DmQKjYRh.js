@@ -1,4 +1,4 @@
-import{A as e,N as t,P as n}from"./index-CXry8DmD.js";var r=n(t(),1),i=e(),a=24e5,o=4,s=8,c=90,l=`#version 300 es
+import{B as e,L as t,V as n}from"./index-Cro4Hwpw.js";var r=n(e(),1),i=t(),a=24e5,o=4,s=8,c=90,l=`#version 300 es
 const vec2 corners[3] = vec2[3](vec2(-1.0, -1.0), vec2(3.0, -1.0), vec2(-1.0, 3.0));
 void main() {
   gl_Position = vec4(corners[gl_VertexID], 0.0, 1.0);
