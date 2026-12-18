@@ -1,9 +1,11 @@
 import { Suspense, lazy } from 'react'
 import useIsDesktop from '../hooks/useIsDesktop'
 import useTheme from '../hooks/useTheme'
+import { loadBalatro } from '../intro'
 
 // Loaded on demand: phones never download the WebGL code at all.
-const Balatro = lazy(() => import('./Balatro'))
+// (On desktop the splash preloads it, see intro.js.)
+const Balatro = lazy(loadBalatro)
 
 // Paint colours per theme. Balatro reads its props every frame, so switching
 // theme recolours the running animation without restarting it.

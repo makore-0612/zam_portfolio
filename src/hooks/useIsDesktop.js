@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react'
 
 // "PC" = wide screen + a real mouse. Tablets/phones (touch) count as mobile,
 // even in landscape.
-const DESKTOP_QUERY = '(min-width: 768px) and (hover: hover) and (pointer: fine)'
+export const DESKTOP_QUERY = '(min-width: 768px) and (hover: hover) and (pointer: fine)'
 
 const subscribe = callback => {
   const mql = window.matchMedia(DESKTOP_QUERY)

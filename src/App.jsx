@@ -1,10 +1,6 @@
-import { lazy } from 'react'
 import { HashRouter, Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout'
-
-const Home = lazy(() => import('./pages/Home'))
-const Projects = lazy(() => import('./pages/Projects'))
-const About = lazy(() => import('./pages/About'))
+import { Home, Projects, About } from './routes'
 
 export default function App() {
   return (

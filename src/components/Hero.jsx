@@ -1,15 +1,36 @@
 import { useTranslation } from 'react-i18next'
 import DotGrid from './DotGrid'
+import useIsDesktop from '../hooks/useIsDesktop'
+import useTheme from '../hooks/useTheme'
 import SplitText from './SplitText'
 
 const BASE = import.meta.env.BASE_URL
 
+// Hex only (the grid is drawn in WebGL). Base ≈ the old 18% dots over the page.
+const DOT_COLORS = {
+  dark:  { baseColor: '#373c48', activeColor: '#2dd4bf' },
+  light: { baseColor: '#cbced4', activeColor: '#0f766e' },
+}
+
 export default function Hero() {
   const { t } = useTranslation()
+  const isDesktop = useIsDesktop()
+  const { theme } = useTheme()
 
   return (
     <section className="relative pt-6 pb-4">
-      <DotGrid cols={20} rows={10} className="hidden md:block top-0 right-0" />
+      {isDesktop && (
+        <div aria-hidden="true" className="absolute top-0 right-0 w-[360px] h-[180px] pointer-events-none select-none">
+          <DotGrid
+            {...DOT_COLORS[theme]}
+            dotSize={3}
+            gap={18}
+            proximity={110}
+            shockRadius={200}
+            shockStrength={3}
+          />
+        </div>
+      )}
 
       <div className="hidden md:block absolute top-18 right-60 w-40 md:w-50 pointer-events-none select-none z-10">
         <img

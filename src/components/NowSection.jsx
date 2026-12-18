@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import Reveal from './Reveal'
 import Spotlight from './Spotlight'
+import DecryptedText from './DecryptedText'
 import { now } from '../data/now'
 
 const text = (value, lang) => (typeof value === 'string' ? value : value[lang] ?? value.en)
@@ -13,7 +14,14 @@ export default function NowSection() {
     <section className="pb-6">
       <Reveal>
         <h2 className="font-mono text-xs tracking-widest uppercase text-subtle mb-3">
-          <span className="text-accent">//</span> {t('now.title')}
+          <span className="text-accent">//</span>{' '}
+          <DecryptedText
+            text={t('now.title')}
+            animateOn="inViewHover"
+            sequential
+            speed={45}
+            scrambleColor="var(--color-accent)"
+          />
         </h2>
       </Reveal>
 

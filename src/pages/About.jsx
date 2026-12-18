@@ -2,13 +2,22 @@ import { useTranslation } from 'react-i18next'
 import SplitText from '../components/SplitText'
 import ScrollFade from '../components/ScrollFade'
 import Spotlight from '../components/Spotlight'
+import DecryptedText from '../components/DecryptedText'
 import Timeline, { TimelineItem } from '../components/Timeline'
 import { prof, education, experience } from '../data/profile'
 
 function SectionHeader({ title }) {
   return (
     <div className="flex items-center gap-4 mb-8">
-      <h2 className="text-fg font-bold text-2xl whitespace-nowrap">{title}</h2>
+      <h2 className="text-fg font-bold text-2xl whitespace-nowrap">
+        <DecryptedText
+          text={title}
+          animateOn="inViewHover"
+          sequential
+          speed={40}
+          scrambleColor="var(--color-accent)"
+        />
+      </h2>
       <div className="flex-1 h-px bg-gradient-to-r from-accent/60 via-line-strong/70 to-transparent" />
     </div>
   )

@@ -54,5 +54,22 @@
     "experience": "Experiencia Laboral",
     "cv_text": "Puedes leer mi currículum más a detalle",
     "cv_link": "aquí ↗"
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "¡Ponte en contacto!",
+    "subtitle": "¿Tienes un proyecto, una oportunidad o solo una pregunta? Déjame un mensaje y te respondo lo antes posible.",
+    "name": "Nombre",
+    "name_placeholder": "Tu nombre",
+    "email": "Correo",
+    "email_placeholder": "tu@correo.com",
+    "message": "Mensaje",
+    "message_placeholder": "Cuéntame qué tienes en mente…",
+    "send": "Enviar mensaje",
+    "sending": "Enviando",
+    "sent": "¡Enviado!",
+    "retry": "Reintentar",
+    "success": "¡Gracias por escribir! Te respondo pronto a tu correo.",
+    "error": "No se pudo enviar el mensaje. Inténtalo de nuevo o escríbeme directo a"
   }
 }

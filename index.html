@@ -23,8 +23,38 @@
         if (theme === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f4f6f9')
       })()
     </script>
+    <!-- Splash screen: plain HTML/CSS so it shows instantly, before any JS or
+         CSS bundle loads. src/intro.js fades it out once the page is ready. -->
+    <style>
+      html { background: #0B1120; }
+      html[data-theme="light"] { background: #f4f6f9; }
+      #splash {
+        position: fixed; inset: 0; z-index: 100;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.1rem;
+        background: #0B1120; color: #ffffff;
+        font-family: 'Inter', system-ui, sans-serif;
+        transition: opacity .8s ease-in-out, visibility 0s linear .8s;
+      }
+      html[data-theme="light"] #splash { background: #f4f6f9; color: #0f172a; }
+      #splash img { width: 104px; height: 104px; animation: splash-in .9s cubic-bezier(.22, 1, .36, 1) both; }
+      #splash p {
+        margin: 0; font-size: 1.35rem; font-weight: 600; letter-spacing: .01em;
+        animation: splash-in .9s cubic-bezier(.22, 1, .36, 1) .15s both;
+      }
+      #splash.splash--out { opacity: 0; visibility: hidden; }
+      @keyframes splash-in { from { opacity: 0; transform: translateY(10px) scale(.96); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) {
+        #splash img, #splash p { animation: none; }
+        #splash { transition-duration: .3s, 0s; transition-delay: 0s, .3s; }
+      }
+    </style>
+    <noscript><style>#splash { display: none; }</style></noscript>
   </head>
   <body>
+    <div id="splash" aria-hidden="true">
+      <img src="/images/logo.png" alt="" width="104" height="104" />
+      <p>Ángel Zamora</p>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

@@ -54,5 +54,22 @@
     "experience": "Work Experience",
     "cv_text": "You can check my full curriculum",
     "cv_link": "here ↗"
+  },
+  "contact": {
+    "label": "Get in touch",
+    "title": "Let's talk!",
+    "subtitle": "Have a project, an opportunity or just a question? Leave me a message and I'll get back to you as soon as I can.",
+    "name": "Name",
+    "name_placeholder": "Your name",
+    "email": "Email",
+    "email_placeholder": "you@example.com",
+    "message": "Message",
+    "message_placeholder": "Tell me what you have in mind…",
+    "send": "Send message",
+    "sending": "Sending",
+    "sent": "Sent!",
+    "retry": "Try again",
+    "success": "Thanks for writing! I'll reply to your email soon.",
+    "error": "The message couldn't be sent. Try again, or write to me directly at"
   }
 }
