@@ -44,9 +44,9 @@ export default function Typewriter({
 
   return (
     <span className={`font-mono ${className}`} aria-label={words.join(', ')}>
-      {prefix && <span className="text-gray-500" aria-hidden="true">{prefix}</span>}
-      <span className="text-teal-400" aria-hidden="true">{reduceMotion ? words[0] : text}</span>
-      <span className="text-teal-300 animate-pulse" aria-hidden="true">▍</span>
+      {prefix && <span className="text-subtle" aria-hidden="true">{prefix}</span>}
+      <span className="text-accent" aria-hidden="true">{reduceMotion ? words[0] : text}</span>
+      <span className="text-accent-hi animate-pulse" aria-hidden="true">▍</span>
     </span>
   )
 }

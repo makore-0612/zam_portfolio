@@ -5,15 +5,15 @@ export default function SocialLinks({ size = 20, className = 'flex items-center 
   return (
     <div className={className}>
       <a href={`mailto:${EMAIL}`} aria-label="Email"
-         className="text-gray-400 hover:text-white transition-colors">
+         className="text-muted hover:text-fg transition-colors">
         <FiMail size={size} />
       </a>
       <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-         className="text-gray-400 hover:text-white transition-colors">
+         className="text-muted hover:text-fg transition-colors">
         <FiLinkedin size={size} />
       </a>
       <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label="GitHub"
-         className="text-gray-400 hover:text-white transition-colors">
+         className="text-muted hover:text-fg transition-colors">
         <FiGithub size={size} />
       </a>
     </div>

@@ -23,7 +23,7 @@ export default function Hero() {
         <SplitText
           text={t('hero.line1')}
           tag="p"
-          className="text-white text-3xl md:text-4xl font-normal leading-snug"
+          className="text-fg text-3xl md:text-4xl font-normal leading-snug"
           delay={100}
           duration={1.2}
           ease="power3.out"
@@ -38,7 +38,7 @@ export default function Hero() {
           <SplitText
             text={t('hero.line2')}
             tag="h1"
-            className="text-white text-8xl md:text-9xl font-extrabold leading-none tracking-tight pb-5"
+            className="text-fg text-8xl md:text-9xl font-extrabold leading-none tracking-tight pb-5"
             delay={80}
             duration={1.5}
             ease="power4.out"

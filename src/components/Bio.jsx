@@ -15,10 +15,10 @@ export default function Bio() {
         className="w-35 h-35 md:w-45 md:h-45 rounded-full object-cover flex-shrink-0"
       />
       <div className="flex flex-col gap-2">
-        <p className="text-white font-semibold text-md md:text-3xl leading-snug">
+        <p className="text-fg font-semibold text-md md:text-3xl leading-snug">
           {t('bio.primary')}
         </p>
-        <p className="text-gray-400 text-sm md:text-lg leading-relaxed">
+        <p className="text-muted text-sm md:text-lg leading-relaxed">
           {t('bio.secondary')}
         </p>
       </div>

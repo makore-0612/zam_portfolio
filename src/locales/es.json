@@ -7,7 +7,9 @@
       "Modelos predictivos",
       "Business Intelligence"
     ],
-    "lang_toggle": "EN"
+    "lang_toggle": "EN",
+    "theme_to_light": "Cambiar a modo claro",
+    "theme_to_dark": "Cambiar a modo oscuro"
   },
   "hero": {
     "line1": "Convirtiendo datos en",

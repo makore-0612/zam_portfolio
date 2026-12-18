@@ -39,13 +39,13 @@ export default function HamburgerMenu() {
       <button
         onClick={() => setIsOpen(o => !o)}
         className="w-8 h-8 flex flex-col justify-center items-center gap-[5px]
-                   rounded-md border border-gray-600 hover:border-gray-400
+                   rounded-md border border-line-strong hover:border-muted
                    transition-colors cursor-pointer"
         aria-label="Open menu"
       >
-        <span className="block w-4 h-px bg-gray-300" />
-        <span className="block w-4 h-px bg-gray-300" />
-        <span className="block w-4 h-px bg-gray-300" />
+        <span className="block w-4 h-px bg-fg-soft" />
+        <span className="block w-4 h-px bg-fg-soft" />
+        <span className="block w-4 h-px bg-fg-soft" />
       </button>
 
       <AnimatePresence>
@@ -57,7 +57,7 @@ export default function HamburgerMenu() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.25 }}
-              className="fixed inset-0 bg-[#0B1120]/75 backdrop-blur-sm z-40"
+              className="fixed inset-0 bg-page/75 backdrop-blur-sm z-40"
               onClick={close}
             />
 
@@ -68,14 +68,14 @@ export default function HamburgerMenu() {
               exit={{ opacity: 0, scale: 0.88 }}
               transition={{ duration: 0.22, ease: 'easeOut' }}
               style={{ transformOrigin: 'top right' }}
-              className="fixed top-4 right-4 z-50 bg-[#152032] border border-gray-700 rounded-3xl
+              className="fixed top-4 right-4 z-50 bg-surface-2 border border-line-strong/70 rounded-3xl
                          p-7 w-72 md:w-80 flex flex-col gap-8 shadow-2xl"
             >
               <div className="flex justify-end">
                 <button onClick={close} aria-label="Close menu"
                   className="relative w-8 h-8 flex items-center justify-center rounded-md cursor-pointer">
-                  <span className="absolute w-4 h-px bg-gray-300 rotate-45" />
-                  <span className="absolute w-4 h-px bg-gray-300 -rotate-45" />
+                  <span className="absolute w-4 h-px bg-fg-soft rotate-45" />
+                  <span className="absolute w-4 h-px bg-fg-soft -rotate-45" />
                 </button>
               </div>
 
@@ -87,8 +87,8 @@ export default function HamburgerMenu() {
                     onClick={close}
                     className={`text-2xl font-bold transition-colors duration-150 ${
                       location.pathname === to
-                        ? 'text-white'
-                        : 'text-gray-500 hover:text-white'
+                        ? 'text-fg'
+                        : 'text-subtle hover:text-fg'
                     }`}
                   >
                     {label}

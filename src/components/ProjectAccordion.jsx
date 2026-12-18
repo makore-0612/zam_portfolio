@@ -13,8 +13,8 @@ export default function ProjectAccordion({ project }) {
 
   return (
     <div
-      className="group/spot relative bg-[#152032] rounded-2xl overflow-hidden
-                 ring-1 ring-white/5 hover:ring-teal-400/30 transition-shadow duration-300"
+      className="group/spot relative bg-surface-2 rounded-2xl overflow-hidden
+                 ring-1 ring-edge hover:ring-accent/30 transition-shadow duration-300"
     >
       <Spotlight />
 
@@ -24,8 +24,8 @@ export default function ProjectAccordion({ project }) {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="group text-white font-bold text-lg
-                       hover:text-teal-400 transition-colors duration-200"
+            className="group text-fg font-bold text-lg
+                       hover:text-accent transition-colors duration-200"
           >
             {title[lang]}
             <span className="inline-block ml-1.5 text-base opacity-50 -translate-y-0.5 translate-x-0
@@ -51,8 +51,8 @@ export default function ProjectAccordion({ project }) {
         <button
           onClick={() => setIsOpen(o => !o)}
           aria-expanded={isOpen}
-          className="flex-shrink-0 text-gray-400 text-sm font-semibold
-                     hover:text-teal-300 transition-colors duration-200 cursor-pointer"
+          className="flex-shrink-0 text-muted text-sm font-semibold
+                     hover:text-accent-hi transition-colors duration-200 cursor-pointer"
         >
           {isOpen ? t('projects_page.details_close') : t('projects_page.details_open')}
         </button>
@@ -71,7 +71,7 @@ export default function ProjectAccordion({ project }) {
           >
             <div className="flex flex-col md:flex-row gap-5 px-6 pb-6">
 
-              <div className="flex-shrink-0 w-full md:w-52 h-44 rounded-xl overflow-hidden bg-[#0d1a2b]">
+              <div className="flex-shrink-0 w-full md:w-52 h-44 rounded-xl overflow-hidden bg-inset">
                 {image ? (
                   <img
                     src={image}
@@ -79,23 +79,23 @@ export default function ProjectAccordion({ project }) {
                     className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center text-gray-600 text-xs">
+                  <div className="w-full h-full flex items-center justify-center text-faint text-xs">
                     image placeholder
                   </div>
                 )}
               </div>
 
               <div className="flex-1 flex flex-col justify-between gap-4">
-                <p className="text-gray-300 text-sm leading-relaxed">
+                <p className="text-fg-soft text-sm leading-relaxed">
                   {description[lang]}
                 </p>
                 {collaborators?.length > 0 && (
-                  <p className="text-gray-400 text-sm">
+                  <p className="text-muted text-sm">
                     {lang === 'es' ? 'En colaboración con ' : 'In collaboration with '}
                     {collaborators.map((c, i) => (
                       <span key={c.github}>
                         <a href={c.github} target="_blank" rel="noopener noreferrer"
-                          className="text-teal-400 hover:underline">
+                          className="text-accent hover:underline">
                           {c.name}
                         </a>
                         {i < collaborators.length - 1 && ', '}

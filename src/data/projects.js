@@ -9,9 +9,7 @@ import {
   SiPlotly,
   SiPytest,
   SiKaggle,
-  SiPandas,
   SiApachespark,
-  SiJupyter,
   SiReact,
   SiVite,
 } from 'react-icons/si'
@@ -34,7 +32,7 @@ export const projects = [
       { name: 'Nadia Ramos', github: 'https://github.com/Nad2710' },
       { name: 'Karen A. Castrillo', github: 'https://github.com/agn3si' }
     ],
-    image: `${BASE}images/sen.png`,
+    image: `${BASE}images/sen.webp`,
     tools: [
       { Icon: SiPython,      color: '#3776AB', label: 'Python'       },
       { Icon: SiApachespark, color: '#E25A1C', label: 'Apache Spark' },

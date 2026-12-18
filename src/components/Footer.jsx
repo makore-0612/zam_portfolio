@@ -6,13 +6,13 @@ export default function Footer() {
   const { t } = useTranslation()
 
   return (
-    <footer className="border-t border-gray-800/80 bg-[#0B1120]/70 backdrop-blur-md mt-auto">
+    <footer className="border-t border-line/80 bg-page/70 backdrop-blur-md mt-auto">
       <div className="w-full max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-        <span className="text-gray-500 text-sm">© 2026</span>
+        <span className="text-subtle text-sm">© 2026</span>
 
         <a
           href={`mailto:${EMAIL}`}
-          className="text-gray-400 text-sm hover:text-white transition-colors"
+          className="text-muted text-sm hover:text-fg transition-colors"
         >
           {t('footer.contact')}
         </a>

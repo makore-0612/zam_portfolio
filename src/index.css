@@ -1,16 +1,62 @@
 @import "tailwindcss";
 
+/* Theme tokens. Dark is the default; [data-theme="light"] on <html> swaps the
+   values, so every utility built on them (text-fg, bg-surface, ring-edge…)
+   follows the theme with no `dark:`/`light:` variants in the components.
+   The attribute is set before first paint by the inline script in index.html. */
 @theme {
-  --color-navy: #0B1120;
-  --color-navy-card: #111827;
-  --color-navy-light: #1a2540;
+  --color-page: #0B1120;       /* page background                     */
+  --color-surface: #111827;    /* cards (NavCard, NowSection)         */
+  --color-surface-2: #152032;  /* panels (projects, menu, experience) */
+  --color-inset: #0d1a2b;      /* wells inside panels                 */
+
+  --color-fg: #ffffff;         /* headings, primary text              */
+  --color-fg-soft: #d1d5db;    /* body copy            (gray-300)     */
+  --color-muted: #9ca3af;      /* secondary text       (gray-400)     */
+  --color-subtle: #6b7280;     /* tertiary text        (gray-500)     */
+  --color-faint: #4b5563;      /* placeholders         (gray-600)     */
+
+  --color-line: #1f2937;       /* dividers             (gray-800)     */
+  --color-line-strong: #4b5563;/* control borders      (gray-600)     */
+  --color-edge: rgb(255 255 255 / 0.05); /* hairline ring on cards   */
+
+  --color-accent: #2dd4bf;     /* teal-400 */
+  --color-accent-hi: #5eead4;  /* teal-300 */
+  --color-accent-lo: #0d9488;  /* teal-600 */
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --color-page: #f4f6f9;
+  --color-surface: #ffffff;
+  --color-surface-2: #ffffff;
+  --color-inset: #e8edf3;
+
+  --color-fg: #0f172a;
+  --color-fg-soft: #334155;
+  --color-muted: #475569;
+  --color-subtle: #64748b;
+  --color-faint: #94a3b8;
+
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e1;
+  --color-edge: rgb(15 23 42 / 0.08);
+
+  /* Teal-400 is unreadable on white; darker steps keep the same hue. */
+  --color-accent: #0f766e;     /* teal-700 */
+  --color-accent-hi: #0d9488;  /* teal-600 */
+  --color-accent-lo: #0f766e;  /* teal-700 */
+}
+
+:root {
+  color-scheme: dark;
 }
 
 html,
 body,
 #root {
-  background-color: #0B1120;
-  color: white;
+  background-color: var(--color-page);
+  color: var(--color-fg);
   font-family: 'Inter', system-ui, sans-serif;
   margin: 0;
   padding: 0;

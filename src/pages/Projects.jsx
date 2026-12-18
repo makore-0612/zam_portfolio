@@ -13,7 +13,7 @@ export default function Projects() {
         <SplitText
           text={t('projects_page.title')}
           tag="h1"
-          className="text-7xl md:text-9xl font-extrabold text-white pb-5"
+          className="text-7xl md:text-9xl font-extrabold text-fg pb-5"
           delay={55}
           duration={0.9}
           ease="power4.out"
@@ -27,7 +27,7 @@ export default function Projects() {
       </div>
 
       <Reveal delay={0.3}>
-        <p className="text-center text-gray-400 text-base md:text-lg mb-6">
+        <p className="text-center text-muted text-base md:text-lg mb-6">
           {t('projects_page.click_hint')}
         </p>
       </Reveal>
@@ -41,14 +41,14 @@ export default function Projects() {
       </div>
 
       <Reveal className="mt-10 mb-4 text-center">
-        <p className="text-gray-400 text-sm">
+        <p className="text-muted text-sm">
           {t('projects_page.more_text')}{' '}
           <a
             href="https://github.com/makore-0612?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white underline underline-offset-4 decoration-teal-400/60
-                       hover:text-teal-300 transition-colors"
+            className="text-fg underline underline-offset-4 decoration-accent/60
+                       hover:text-accent-hi transition-colors"
           >
             {t('projects_page.more_link')}
           </a>

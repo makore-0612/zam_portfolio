@@ -8,14 +8,15 @@ export default function DotGrid({ cols = 14, rows = 8, className = '' }) {
           cx={c * 18 + 9}
           cy={r * 18 + 9}
           r={1.5}
-          fill="rgba(255,255,255,0.18)"
+          fill="currentColor"
+          fillOpacity={0.18}
         />
       )
     }
   }
   return (
     <svg
-      className={`absolute pointer-events-none select-none ${className}`}
+      className={`absolute text-fg pointer-events-none select-none ${className}`}
       width={cols * 18}
       height={rows * 18}
       xmlns="http://www.w3.org/2000/svg"
